@@ -54,6 +54,19 @@ replaces each city's files every quarter, so a later download will give slightly
 The notebooks are written for Google Colab (they use `google.colab` to mount Drive). Libraries are
 listed in `requirements.txt`; the extra ones are installed inside the notebooks with `!pip install`.
 
+## Reading the hurdle model in Cell 20
+
+The first stage estimates whether a listing has at least one review. For binary predictors,
+`AME_pp` is the average predicted probability difference in percentage points when the indicator
+changes from 0 to 1. Continuous predictors use average derivatives.
+
+| Indicator | Copenhagen (pp) | Edinburgh (pp) |
+|---|---:|---:|
+| Superhost | +8.98 | +5.66 |
+| Entire home versus other room types | +2.58 | +3.12 |
+
+These are adjusted associations. The second stage models review counts among listings with at least one review.
+
 ## Note on the random seed
 
 The settings cell sets a seed from the group number: `SEED = "BU7154G10"`. The seed is only used
