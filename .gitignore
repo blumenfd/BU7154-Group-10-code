@@ -1,0 +1,6 @@
+# Data files are not stored in this repository (see README: Data)
+*.csv.gz
+*.csv
+*.geojson
+.DS_Store
+.ipynb_checkpoints/

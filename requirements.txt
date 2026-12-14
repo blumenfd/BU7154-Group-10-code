@@ -1,0 +1,11 @@
+# Python libraries used by the notebooks (Google Colab already includes the first five)
+pandas
+numpy
+matplotlib
+scipy
+statsmodels
+tqdm
+# installed inside the notebooks with !pip install
+vaderSentiment
+py3langid
+deep-translator   # only needed if RUN_TRANSLATION = True (it was False for our results)
