@@ -56,12 +56,10 @@ listed in `requirements.txt`; the extra ones are installed inside the notebooks 
 
 ## Note on the random seed
 
-The settings cell sets a seed from the group number: `SEED = "BU7154G10"`. The city notebooks were first
-run with the seed text `BU7154G15` (set before our group number was confirmed) and re-run on 14 December 2026
-with `BU7154G10`. All tables, model results and row counts were identical in both runs. The seed is only used
-(a) to draw a random sample of listings when a city has more than 50,000 (neither city does), (b) to choose
-comments for translation (switched off, `RUN_TRANSLATION = False`), and (c) to pick five example comments to
-print, which is the only output that changed. The comparison notebook does not use the seed.
+The settings cell sets a seed from the group number: `SEED = "BU7154G10"`. The seed is only used
+(a) to draw a random sample of listings when a city has more than 50,000 (neither city does, so all listings
+are used), (b) to choose comments for translation (switched off, `RUN_TRANSLATION = False`), and (c) to pick
+five example comments to print. The comparison notebook does not use the seed.
 
 ## References
 
